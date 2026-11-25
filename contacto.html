@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto y Redes | Tercer Tiempo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <div class="header-izq">
+            <button id="btn-menu-hamburguesa" class="btn-hamburguesa" aria-label="Abrir menú">☰</button>
+            <div class="logo">
+                <a href="index.html">
+                    <img src="img/logo.png" alt="Tercer Tiempo" class="logo-img">
+                </a>
+            </div>
+        </div>
+
+        <div class="buscador-contenedor">
+            <svg class="icono-buscador" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="input-buscador" class="input-buscador" placeholder="Buscar equipo, selección o año...">
+        </div>
+
+        <button id="btn-abrir-carrito" class="btn-carrito">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span>Carrito (<span id="contador-carrito">0</span>)</span>
+        </button>
+    </header>
+
+    <!-- MENÚ LATERAL DESPLEGABLE -->
+    <div id="menu-lateral" class="menu-lateral-oculto">
+        <div class="menu-lateral-contenido">
+            <div class="menu-lateral-header">
+                <h3>Menú Principal</h3>
+                <button id="btn-cerrar-menu" class="btn-cerrar-menu">✖</button>
+            </div>
+
+            <ul class="menu-lateral-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="como-comprar.html">Cómo comprar</a></li>
+                <li><a href="contacto.html">Contacto y Redes</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- CONTENIDO: CONTACTO Y REDES -->
+    <main class="como-comprar-contenedor">
+        <h1>Contacto y Redes</h1>
+        <p class="como-comprar-sub">¿Tenés alguna duda sobre un talle, un modelo especial o tu envío? Escribinos directo por cualquiera de nuestros canales:</p>
+
+        <div class="pasos-grid">
+            
+            <!-- TARJETA WHATSAPP -->
+            <div class="paso-card" style="justify-content: space-between;">
+                <div>
+                    <div class="paso-numero" style="display: inline-flex; align-items: center; justify-content: center;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                        </svg>
+                    </div>
+                    <h3>WhatsApp Directo</h3>
+                    <p style="margin-bottom: 1.5rem;">Consultas rápidas sobre stock disponible, medidas de talles, envíos y seguimiento de pedidos.</p>
+                </div>
+                <a href="https://wa.me/5493482599517?text=Hola%20Tercer%20Tiempo!%20Tengo%20una%20consulta." target="_blank" class="btn-comprar" style="text-decoration: none; text-align: center; display: block;">
+                    Escribir por WhatsApp
+                </a>
+            </div>
+
+            <!-- TARJETA INSTAGRAM -->
+            <div class="paso-card" style="justify-content: space-between;">
+                <div>
+                    <div class="paso-numero" style="display: inline-flex; align-items: center; justify-content: center;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </div>
+                    <h3>Instagram Oficial</h3>
+                    <p style="margin-bottom: 1.5rem;">Enterate antes que nadie de los nuevos ingresos, sorteos y fotos reales de nuestras casacas.</p>
+                </div>
+                <a href="https://www.instagram.com/tercertiempo_store_/" target="_blank" class="btn-agregar" style="text-decoration: none; text-align: center; display: block;">
+                    Seguir en Instagram
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- PANEL DEL CARRITO -->
+    <aside id="panel-carrito" class="carrito-oculto">
+        <div class="carrito-contenido">
+            <div class="carrito-header">
+                <h3>Tu Pedido</h3>
+                <button id="btn-cerrar-carrito">✖</button>
+            </div>
+            <div id="items-carrito" class="carrito-items">
+                <p class="carrito-vacio">Todavía no agregaste camisetas.</p>
+            </div>
+            <div class="carrito-footer">
+                <p class="total">Total: $<span id="total-carrito">0</span></p>
+                <div class="datos-envio">
+                    <input type="text" id="input-provincia" class="input-envio" placeholder="Provincia (ej: Santa Fe, Buenos Aires...)">
+                    <div class="fila-envio">
+                        <input type="text" id="input-ciudad" class="input-envio" placeholder="Ciudad / Localidad">
+                        <input type="text" id="input-cp" class="input-envio" placeholder="Cód. Postal">
+                    </div>
+                    <input type="text" id="input-direccion" class="input-envio" placeholder="Dirección (calle, número, piso/depto)">
+                </div>
+                <button id="btn-whatsapp" class="btn-comprar">Pedir por WhatsApp</button>
+            </div>
+        </div>
+    </aside>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-copyright">
+            <p>© 2026 Tercer Tiempo — Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

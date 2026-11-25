@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tercer Tiempo | Fútbol • Camisetas • Cultura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <div class="header-izq">
+            <button id="btn-menu-hamburguesa" class="btn-hamburguesa" aria-label="Abrir menú">☰</button>
+            <div class="logo">
+                <a href="index.html">
+                    <img src="img/logo.png" alt="Tercer Tiempo" class="logo-img">
+                </a>
+            </div>
+        </div>
+
+        <div class="buscador-contenedor">
+            <svg class="icono-buscador" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="input-buscador" class="input-buscador" placeholder="Buscar equipo, selección o año...">
+        </div>
+
+        <button id="btn-abrir-carrito" class="btn-carrito">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span>Carrito (<span id="contador-carrito">0</span>)</span>
+        </button>
+    </header>
+
+    <!-- MENÚ LATERAL DESPLEGABLE -->
+    <div id="menu-lateral" class="menu-lateral-oculto">
+        <div class="menu-lateral-contenido">
+            <div class="menu-lateral-header">
+                <h3>Menú Principal</h3>
+                <button id="btn-cerrar-menu" class="btn-cerrar-menu">✖</button>
+            </div>
+
+            <ul class="menu-lateral-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="como-comprar.html">Cómo comprar</a></li>
+                <li><a href="contacto.html">Contacto y Redes</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- BANNER PRINCIPAL -->
+    <section class="banner">
+        <p class="banner-subtitulo">FÚTBOL • CAMISETAS • CULTURA</p>
+        <h2>Las mejores casacas, en un solo lugar</h2>
+        <p>Versiones jugador, hincha y retro. Envíos a todo el país.</p>
+    </section>
+
+    <!-- VITRINA DESTACADA -->
+    <section class="vitrina-hero">
+        <div class="vitrina-encabezado">
+            <h2>INGRESOS DESTACADOS</h2>
+        </div>
+
+        <div class="vitrina-slider">
+            <button id="vitrina-prev" class="vitrina-flecha" aria-label="Anterior">❮</button>
+            <div id="vitrina-pares" class="vitrina-grid"></div>
+            <button id="vitrina-next" class="vitrina-flecha" aria-label="Siguiente">❯</button>
+        </div>
+    </section>
+
+    <!-- PANEL DEL CARRITO DE COMPRAS -->
+    <aside id="panel-carrito" class="carrito-oculto">
+        <div class="carrito-contenido">
+            <div class="carrito-header">
+                <h3>Tu Pedido</h3>
+                <button id="btn-cerrar-carrito">✖</button>
+            </div>
+            
+            <div id="items-carrito" class="carrito-items">
+                <p class="carrito-vacio">Todavía no agregaste camisetas.</p>
+            </div>
+
+            <div class="carrito-footer">
+                <p class="total">Total: $<span id="total-carrito">0</span></p>
+
+                <div class="datos-envio">
+                    <input type="text" id="input-provincia" class="input-envio" placeholder="Provincia (ej: Santa Fe, Buenos Aires...)">
+                    <div class="fila-envio">
+                        <input type="text" id="input-ciudad" class="input-envio" placeholder="Ciudad / Localidad">
+                        <input type="text" id="input-cp" class="input-envio" placeholder="Cód. Postal">
+                    </div>
+                    <input type="text" id="input-direccion" class="input-envio" placeholder="Dirección (calle, número, piso/depto)">
+                </div>
+
+                <button id="btn-whatsapp" class="btn-comprar">
+                    Pedir por WhatsApp
+                </button>
+            </div>
+        </div>
+    </aside>
+
+    <!-- MODAL DE VISTA RÁPIDA DE PRODUCTO -->
+    <div id="modal-producto" class="modal-oculto">
+        <div class="modal-contenido">
+            <button id="btn-cerrar-modal" class="btn-cerrar-modal">✖</button>
+            
+            <div class="modal-cuerpo">
+                <div class="modal-imagen">
+                    <img id="modal-img" src="" alt="Vista completa de camiseta">
+                </div>
+                
+                <div class="modal-info">
+                    <h2 id="modal-titulo">Nombre de la Camiseta</h2>
+                    <p id="modal-precio" class="precio">$0</p>
+                    <p id="modal-descripcion" class="modal-desc">
+                        Tela respirable de primera calidad, escudos bordados/termosellados y detalles fieles a la original.
+                    </p>
+                    
+                    <div class="selector-talle">
+                        <label for="modal-talle">Elegí tu talle:</label>
+                        <select id="modal-talle" class="talle-input"></select>
+                    </div>
+
+                    <button id="modal-btn-agregar" class="btn-agregar">
+                        Agregar al carrito
+                    </button>
+                    <button id="modal-btn-consultar" class="btn-consultar-wsp">
+                        ¿Buscás otro talle? Consultanos por WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer class="footer">
+        <div class="footer-contenedor">
+            
+            <!-- Columna 1: Marca y Redes -->
+            <div class="footer-columna">
+                <h3 class="footer-titulo">TERCER TIEMPO</h3>
+                <p class="footer-lema">FÚTBOL • CAMISETAS • CULTURA</p>
+                <p class="footer-texto">Casacas actuales y retro con la mejor calidad del mercado.</p>
+                <div class="footer-redes">
+                    <a href="https://www.instagram.com/tercertiempo_store_/" target="_blank" class="btn-red" style="display: inline-flex; align-items: center; gap: 8px;">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                        Seguinos en Instagram
+                    </a>
+                </div>
+            </div>
+
+            <!-- Columna 2: Envíos -->
+            <div class="footer-columna">
+                <h4>Envíos a todo el país</h4>
+                <ul class="footer-lista">
+                    <li>• Despachos por Correo Argentino y Andreani</li>
+                    <li>• Entregas en el día en zona local</li>
+                    <li>• Seguimiento de paquete por WhatsApp</li>
+                </ul>
+            </div>
+
+            <!-- Columna 3: Medios de pago -->
+            <div class="footer-columna">
+                <h4>Medios de pago</h4>
+                <ul class="footer-lista">
+                    <li>• Transferencia bancaria / Alias</li>
+                    <li>• Mercado Pago (dinero en cuenta o tarjetas)</li>
+                    <li>• Efectivo en entregas locales</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-copyright">
+            <p>© 2026 Tercer Tiempo — Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
