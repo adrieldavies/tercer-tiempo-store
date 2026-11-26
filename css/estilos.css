@@ -1899,3 +1899,54 @@ a[href*="instagram.com"]:hover {
 #panel-carrito.carrito-activo .carrito-contenido {
     transform: translateX(0);
 }
+/* =========================================================
+   BARRA DE TALLE Y ORDENAR EN UNA SOLA FILA EN CELULAR
+   ========================================================= */
+@media (max-width: 768px) {
+    /* Contenedor que agrupa los desplegables de talle y orden */
+    div:has(> #select-talle),
+    .barra-orden,
+    .controles-catalogo {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 8px !important;
+        width: 100%;
+    }
+
+    /* Si el contador de resultados está dentro del mismo bloque, pasa arriba ocupando todo el ancho */
+    #contador-resultados {
+        grid-column: 1 / -1;
+        font-size: 0.85rem;
+        margin-bottom: 2px;
+    }
+
+    /* Cualquier wrapper interno de cada select */
+    div:has(> #select-talle) > div,
+    div:has(> #select-orden) > div {
+        width: 100% !important;
+        min-width: 0 !important;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+    }
+
+    /* Ajuste compacto de ambos desplegables para que entren a la par */
+    #select-talle,
+    #select-orden {
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        font-size: 0.82rem !important;
+        padding: 8px 26px 8px 10px !important;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    /* Si tienen etiquetas <label> al costado en PC, se ocultan en móvil para ganar espacio */
+    div:has(> #select-talle) label,
+    div:has(> #select-orden) label {
+        display: none !important;
+    }
+}
